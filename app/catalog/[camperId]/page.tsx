@@ -1,7 +1,7 @@
+import CamperDetails from "@/components/CamperDetails/CamperDetails";
+
 interface CamperPageProps {
-  params: Promise<{
-    camperId: string;
-  }>;
+  params: Promise<{ camperId: string }>;
 }
 
 export default async function CamperPage({
@@ -9,10 +9,5 @@ export default async function CamperPage({
 }: CamperPageProps) {
   const { camperId } = await params;
 
-  return (
-    <main>
-      <h1>Camper Details</h1>
-      <p>Camper ID: {camperId}</p>
-    </main>
-  );
+  return <CamperDetails camperId={camperId} />;
 }

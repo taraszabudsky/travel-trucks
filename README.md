@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TravelTrucks 🚐
+
+TravelTrucks is a web application for browsing and booking campervans for travel. Users can explore available campers, filter them by different criteria, view detailed information, read customer reviews, and submit booking requests.
+
+## Features
+
+- Browse available campervans.
+- Filter campers by location, vehicle type, and equipment.
+- Load more campers while browsing the catalog.
+- View detailed camper information.
+- Explore camper photo galleries.
+- Read customer reviews and ratings.
+- Submit booking requests using a form with validation.
+- Responsive layout for different screen sizes.
+
+## Tech Stack
+
+- **Next.js 16** — React framework.
+- **React 19** — UI library.
+- **TypeScript** — static typing.
+- **TanStack React Query** — server state management and data fetching.
+- **Axios** — HTTP requests.
+- **CSS Modules** — component styling.
+- **React Icons** — icons.
+- **Swiper** — slider functionality.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/taraszabudsky/travel-trucks.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd travel-trucks
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+### Run the Development Server
+
+Start the application:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The page will automatically update when you make changes to the source files.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## API
 
-## Learn More
+The application uses the GoIT Campers API:
 
-To learn more about Next.js, take a look at the following resources:
+[https://campers-api.goit.study](https://campers-api.goit.study)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```text
+travel-trucks/
+├── app/                  # Next.js App Router pages
+├── components/           # Reusable UI components
+├── lib/                  # API, hooks and utilities
+├── public/               # Static assets
+├── types/                # TypeScript types
+├── package.json
+└── README.md
+```
 
-## Deploy on Vercel
+## Build
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To create a production build:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+```
+
+To run the production version locally:
+
+```bash
+npm run start
+```
+
+## Deployment
+
+The application is deployed on Vercel.
+
+**Live Demo:** Add your Vercel deployment URL here.
+
+## Repository
+
+[GitHub — TravelTrucks](https://github.com/taraszabudsky/travel-trucks)
+
+---
+
+Developed as part of the GoIT Fullstack Developer course.

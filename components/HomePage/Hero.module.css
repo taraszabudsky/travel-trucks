@@ -1,0 +1,139 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+
+  width: 100%;
+  min-height: 792px;
+  overflow: hidden;
+
+background-image:
+  linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.2),
+    rgba(0, 0, 0, 0.2)
+  ),
+  url("/images/hero_img.png");
+
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: flex-start;
+
+  width: 100%;
+  max-width: 1440px;
+  min-height: 792px;
+  margin: 0 auto;
+  padding: 188px 64px 80px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+
+  width: 571px;
+  max-width: 100%;
+  color: #f7f7f7;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+.title {
+  width: 571px;
+  height: 32px;
+  margin: 0;
+
+  font-family: var(--font-inter), sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 32px;
+
+  color: #f7f7f7;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.description {
+  width: 550px;
+  max-width: 100%;
+  margin: 0;
+
+  color: #f7f7f7;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.button {
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  width: 173px;
+  height: 56px;
+  padding: 16px 60px;
+
+  border: none;
+  border-radius: 200px;
+  background-color: #829b91;
+  color: #ffffff;
+
+  font-family: var(--font-inter), sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+
+  transition: background-color 150ms ease;
+}
+
+.button:hover {
+  background-color: #687f75;
+}
+
+@media (max-width: 768px) {
+  .hero,
+  .container {
+    min-height: 650px;
+  }
+
+  .container {
+    padding: 140px 24px 64px;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .description {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}

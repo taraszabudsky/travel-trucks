@@ -1,0 +1,127 @@
+.features {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+
+  box-sizing: border-box;
+  width: 650px;
+  height: 360px;
+  padding: 24px;
+
+  background-color: #f7f7f7;
+  border-radius: 16px;
+}
+
+.features h2 {
+  margin: 0;
+
+  color: #101828;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+/* Прибираємо другий заголовок,
+   оскільки у Figma характеристики йдуть без нього */
+.features h2:nth-of-type(2) {
+  display: none;
+}
+
+.amenities {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 8px;
+
+  width: 602px;
+  min-height: 48px;
+}
+
+.amenity {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  box-sizing: border-box;
+  min-height: 48px;
+  padding: 12px 18px;
+
+  border-radius: 100px;
+  background-color: #f2f4f7;
+
+  color: #101828;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+  white-space: nowrap;
+  text-transform: capitalize;
+}
+
+.specifications {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+
+  width: 602px;
+  height: 184px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.specifications li {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 23px;
+  padding: 0;
+
+  border: none;
+
+  color: #101828;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.specifications li span:last-child {
+  font-weight: 500;
+  text-align: right;
+}
+
+@media (max-width: 1200px) {
+  .features {
+    width: 100%;
+    height: auto;
+    min-height: 360px;
+  }
+
+  .amenities,
+  .specifications {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .features {
+    padding: 20px;
+  }
+
+  .amenities {
+    height: auto;
+  }
+}
